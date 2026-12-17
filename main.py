@@ -9,5 +9,5 @@ def home():
 @app.get("/health")
 def health():
     return{
-        "status":"Healthy"
+        "status":"Un-Healthy"
     }
